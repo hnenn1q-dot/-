@@ -1,0 +1,6 @@
+{
+  "name": "مُشار — مغامرة لغة الإشارة السعودية",
+  "description": "لعبة مغامرات ثلاثية الأبعاد تفاعلية للأطفال لتعليم لغة الإشارة السعودية من خلال الاستكشاف واللعب باللمس على الآيباد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

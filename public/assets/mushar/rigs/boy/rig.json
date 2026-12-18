@@ -1,0 +1,96 @@
+{
+  "width": 458,
+  "height": 1012,
+  "groundY": 1009,
+  "centerX": 229,
+  "parts": {
+    "armR": {
+      "file": "armR.png",
+      "x": 310,
+      "y": 393,
+      "w": 111,
+      "h": 273,
+      "pivotX": 335,
+      "pivotY": 442,
+      "zOrder": 1,
+      "parent": "torso"
+    },
+    "thighL": {
+      "file": "thighL.png",
+      "x": 55,
+      "y": 629,
+      "w": 187,
+      "h": 225,
+      "pivotX": 162,
+      "pivotY": 658,
+      "zOrder": 2,
+      "parent": "torso"
+    },
+    "shinL": {
+      "file": "shinL.png",
+      "x": 2,
+      "y": 807,
+      "w": 192,
+      "h": 204,
+      "pivotX": 124,
+      "pivotY": 830,
+      "zOrder": 3,
+      "parent": "thighL"
+    },
+    "thighR": {
+      "file": "thighR.png",
+      "x": 211,
+      "y": 623,
+      "w": 142,
+      "h": 203,
+      "pivotX": 268,
+      "pivotY": 658,
+      "zOrder": 2,
+      "parent": "torso"
+    },
+    "shinR": {
+      "file": "shinR.png",
+      "x": 215,
+      "y": 767,
+      "w": 204,
+      "h": 241,
+      "pivotX": 282,
+      "pivotY": 796,
+      "zOrder": 3,
+      "parent": "thighR"
+    },
+    "torso": {
+      "file": "torso.png",
+      "x": 98,
+      "y": 316,
+      "w": 256,
+      "h": 356,
+      "pivotX": 220,
+      "pivotY": 635,
+      "zOrder": 5,
+      "parent": "root"
+    },
+    "head": {
+      "file": "head.png",
+      "x": 69,
+      "y": 0,
+      "w": 387,
+      "h": 394,
+      "pivotX": 242,
+      "pivotY": 360,
+      "zOrder": 6,
+      "parent": "torso"
+    },
+    "armL": {
+      "file": "armL.png",
+      "x": 7,
+      "y": 269,
+      "w": 151,
+      "h": 227,
+      "pivotX": 128,
+      "pivotY": 428,
+      "zOrder": 7,
+      "parent": "torso"
+    }
+  }
+}
